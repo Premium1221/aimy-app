@@ -93,6 +93,13 @@ export default function Home() {
             <button className="w-full bg-black text-white py-4 rounded-xl font-medium mt-8 hover:bg-gray-800 transition-all transform hover:scale-[1.02] active:scale-[0.98]">
               Log In
             </button>
+
+            {/* Calendar Connect Button */}
+            <Link href="/Calendar/CalendarConnect">
+              <button className="w-full bg-pink-600 text-white py-4 rounded-xl font-medium mt-4 hover:bg-pink-700 transition-all transform hover:scale-[1.02] active:scale-[0.98]">
+                Connect Calendar
+              </button>
+            </Link>
           </div>
 
           {/* Bottom Section */}
