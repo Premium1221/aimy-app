@@ -1,14 +1,15 @@
+// src/app/Calendar/CalendarConnect/page.tsx
 import React from 'react';
 import { Calendar, Clock, ChevronRight } from 'lucide-react';
 
-const CalendarConnectPage = () => {
+export default function CalendarConnectPage() {
   const handleGoogleConnect = () => {
     // TODO: Implement Google Calendar OAuth
     console.log('Connecting to Google Calendar...');
   };
 
   const handleAppleConnect = () => {
-    // TODO: Implement Apple Calendar connection
+    // TODO: Implement Apple Calendar connecti
     console.log('Connecting to Apple Calendar...');
   };
 
@@ -122,6 +123,4 @@ const CalendarConnectPage = () => {
       </div>
     </div>
   );
-};
-
-export default CalendarConnectPage;
+}
